@@ -1,0 +1,37 @@
+[project]
+name = "eclipse-chatbot"
+version = "0.1.0"
+description = "Hansung notices chatbot (FastAPI + LangChain + Pinecone)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "python-dotenv",
+  "pydantic",
+  "requests",
+  "beautifulsoup4",
+  "pymysql",
+  "mysql-connector-python",
+  "pillow",
+  "langchain-openai",
+  "langchain-core",
+  "langchain-pinecone",
+  "langchain-community",
+  "deep-translator",
+  "pinecone",
+  "pyobjc-core; sys_platform == 'darwin'",
+  "pyobjc-framework-Vision; sys_platform == 'darwin'",
+  "websockets>=15.0.1",
+  "streamlit",
+  "websocket-client",
+]
+
+[tool.uv.scripts]
+dev = "uvicorn server:app --reload"
+chat-http = "python server.py"
+crawl = "python crawl.py"
+comgong = "python comgong_crawl.py"
+ocr = "python ocrmac.py"
+ingest = "python upload.py"
+chat-ui = "streamlit run chat.py"

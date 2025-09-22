@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+pymysql
+mysql-connector-python
+pillow
+langchain-openai
+langchain-core
+langchain-pinecone
+langchain-community
+deep-translator
+pinecone
+websockets
